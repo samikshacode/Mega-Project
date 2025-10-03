@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – eFerry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="eFerry Home">eFerry</a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link">Book Ferry</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="support.html" class="nav-link">Support</a>
+      <a href="login.html" class="nav-link is-active button ghost">Login</a>
+      <button id="btn-contrast" class="button small" aria-pressed="false">High Contrast</button>
+      <button id="btn-text" class="button small" aria-pressed="false">Large Text</button>
+      <button id="btn-voice" class="button small" aria-pressed="false" title="Voice Assistant">Voice</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section narrow">
+      <h1>Welcome Back</h1>
+      <form id="login-form" class="form card">
+        <div class="form-row">
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="login-pass">Password</label>
+          <input id="login-pass" name="password" type="password" required />
+        </div>
+        <div class="actions">
+          <button type="submit" class="button primary big">Login</button>
+          <a href="register.html" class="button ghost">Create Account</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> eFerry • Electric Ferry Booking</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

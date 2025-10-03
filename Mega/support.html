@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support – eFerry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="support">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="eFerry Home">eFerry</a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link">Book Ferry</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="support.html" class="nav-link is-active">Support</a>
+      <a href="login.html" class="nav-link button ghost">Login</a>
+      <button id="btn-contrast" class="button small" aria-pressed="false">High Contrast</button>
+      <button id="btn-text" class="button small" aria-pressed="false">Large Text</button>
+      <button id="btn-voice" class="button small" aria-pressed="false" title="Voice Assistant">Voice</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Support & Help</h1>
+      <div class="grid two">
+        <div class="card">
+          <h2>Emergency Helpline</h2>
+          <p class="big">📞 1800-123-3737 (24x7)</p>
+          <p>For medical or safety emergencies during your trip, call immediately.</p>
+        </div>
+        <div class="card">
+          <h2>Chatbot</h2>
+          <div id="chatbot" class="chatbot" aria-live="polite">
+            <div class="chat-log" id="chat-log"></div>
+            <div class="chat-input">
+              <input id="chat-text" type="text" placeholder="Type your question..." aria-label="Chat input" />
+              <button id="chat-send" class="button">Send</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>FAQs</h2>
+          <details>
+            <summary>How do I book a ferry?</summary>
+            <p>Go to Book Ferry, select stations, passengers, luggage, and press Request Ferry.</p>
+          </details>
+          <details>
+            <summary>Can drivers help with luggage?</summary>
+            <p>Yes, all drivers assist with lifting and carrying bags to the platform.</p>
+          </details>
+          <details>
+            <summary>How is fare calculated?</summary>
+            <p>Based on distance, passengers, and luggage weight. It is shown instantly.</p>
+          </details>
+        </div>
+        <div class="card">
+          <h2>Contact Us</h2>
+          <p>Email: help@eferry.example</p>
+          <p>Address: eFerry HQ, Platform Road, City Central</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> eFerry • Electric Ferry Booking</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

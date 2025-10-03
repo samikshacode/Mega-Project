@@ -1,0 +1,17 @@
+{
+  "users": [],
+  "bookings": [
+    {
+      "id": "BKG-1759311733534",
+      "origin": "CSMT",
+      "destination": "Dadar",
+      "passengers": 2,
+      "luggageKg": 20,
+      "fare": 150,
+      "distanceKm": 5.0,
+      "status": "Requested",
+      "payment": "Pending",
+      "createdAt": "2025-10-01T15:12:13.535498Z"
+    }
+  ]
+}

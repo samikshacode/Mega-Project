@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eFerry – Electric Ferry Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="eFerry Home">eFerry</a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link is-active">Home</a>
+      <a href="booking.html" class="nav-link">Book Ferry</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="support.html" class="nav-link">Support</a>
+      <a href="login.html" class="nav-link button ghost">Login</a>
+      <button id="btn-contrast" class="button small" aria-pressed="false">High Contrast</button>
+      <button id="btn-text" class="button small" aria-pressed="false">Large Text</button>
+      <button id="btn-voice" class="button small" aria-pressed="false" title="Voice Assistant">Voice</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge">New • Empathetic assistance</span>
+        <h1 class="hero-title">Electric Ferry Booking for Seniors and Busy Travelers</h1>
+        <p class="hero-subtitle">Never miss your train again. Friendly helpers, smooth rides, and stress‑free luggage support—right to your platform.</p>
+        <div class="hero-cta">
+          <a href="booking.html" class="button primary big" aria-label="Book Ferry Now">Book Ferry</a>
+          <a href="#features" class="button big" aria-label="See How It Works">How it works</a>
+        </div>
+        <div class="trust">
+          <span class="pill">Low-floor carts</span>
+          <span class="pill">Verified drivers</span>
+          <span class="pill">Luggage assistance</span>
+        </div>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <img src="assets/images/elder-ferry.svg" alt="Elderly passengers reaching train with electric ferry" width="320" height="220" />
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Quick stats">
+      <div class="stat card">
+        <div class="stat-num">25k+</div>
+        <div class="stat-label">Riders assisted</div>
+      </div>
+      <div class="stat card">
+        <div class="stat-num">5–7 min</div>
+        <div class="stat-label">Avg pickup time</div>
+      </div>
+      <div class="stat card">
+        <div class="stat-num">98%</div>
+        <div class="stat-label">Satisfaction</div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2>Why eFerry Helps</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>For Seniors</h3>
+          <p>Large buttons, clear steps, and friendly drivers who help with luggage.</p>
+        </article>
+        <article class="card">
+          <h3>For People with Disabilities</h3>
+          <p>Low-floor electric ferries and assistance ensure safe and quick station access.</p>
+        </article>
+        <article class="card">
+          <h3>For Busy Travelers</h3>
+          <p>Door-to-platform service so you never miss a train due to heavy bags.</p>
+        </article>
+        <article class="card">
+          <h3>Transparent Fares</h3>
+          <p>See your fare instantly before you book—no surprises.</p>
+        </article>
+      </div>
+      <div class="center" aria-hidden="true" style="margin-top:8px;">
+        <img src="assets/images/helping-hands.svg" alt="Helping hands with luggage onto platform" width="560" height="210" />
+      </div>
+      <div class="center">
+        <a href="booking.html" class="button primary" aria-label="Book Ferry from Features">Book Ferry</a>
+      </div>
+    </section>
+
+    <section class="testimonial section" aria-label="Testimonial">
+      <div class="card">
+        <p class="quote">“As a senior with heavy bags, I always worried about missing my train. eFerry made it effortless—kind driver, quick ride, no stress.”</p>
+        <p class="author">— Meera K., 68, frequent traveler</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> eFerry • Electric Ferry Booking</p>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

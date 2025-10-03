@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register – eFerry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="register">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="eFerry Home">eFerry</a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link">Book Ferry</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="support.html" class="nav-link">Support</a>
+      <a href="login.html" class="nav-link button ghost">Login</a>
+      <button id="btn-contrast" class="button small" aria-pressed="false">High Contrast</button>
+      <button id="btn-text" class="button small" aria-pressed="false">Large Text</button>
+      <button id="btn-voice" class="button small" aria-pressed="false" title="Voice Assistant">Voice</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section narrow">
+      <h1>Create Your Account</h1>
+      <form id="register-form" class="form card">
+        <div class="form-row">
+          <label for="reg-name">Full Name</label>
+          <input id="reg-name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="reg-email">Email</label>
+          <input id="reg-email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="reg-role">I am a</label>
+          <select id="reg-role" name="role" required>
+            <option value="" disabled selected>Select</option>
+            <option value="passenger">Passenger</option>
+            <option value="operator">Ferry Operator</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="reg-pass">Password</label>
+          <input id="reg-pass" name="password" type="password" required />
+        </div>
+        <div class="actions">
+          <button type="submit" class="button primary big">Register</button>
+          <a href="login.html" class="button ghost">Back to Login</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> eFerry • Electric Ferry Booking</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

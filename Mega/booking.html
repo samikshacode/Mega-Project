@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Ferry – eFerry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="booking">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="eFerry Home">eFerry</a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link is-active">Book Ferry</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="support.html" class="nav-link">Support</a>
+      <a href="login.html" class="nav-link button ghost">Login</a>
+      <button id="btn-contrast" class="button small" aria-pressed="false">High Contrast</button>
+      <button id="btn-text" class="button small" aria-pressed="false">Large Text</button>
+      <button id="btn-voice" class="button small" aria-pressed="false" title="Voice Assistant">Voice</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section narrow">
+      <h1>Book Your Electric Ferry</h1>
+
+      <form id="booking-form" class="form card" aria-describedby="fare-note">
+        <div class="form-row">
+          <label for="origin">Origin Station</label>
+          <select id="origin" name="origin" required>
+            <option value="" disabled selected>Select Origin</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="destination">Destination Station</label>
+          <select id="destination" name="destination" required>
+            <option value="" disabled selected>Select Destination</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="passengers">Passengers</label>
+          <input id="passengers" name="passengers" type="number" min="1" max="8" value="1" required />
+        </div>
+
+        <div class="form-row">
+          <label for="luggage">Luggage Weight (kg)</label>
+          <input id="luggage" name="luggage" type="number" min="0" max="200" value="0" />
+        </div>
+
+        <div class="fare-box" role="status" aria-live="polite">
+          <span>Estimated Fare:</span>
+          <strong id="fare">₹0</strong>
+          <small id="fare-note">Fare updates instantly based on your selection.</small>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="button primary big">Request Ferry</button>
+          <a href="index.html" class="button ghost">Cancel</a>
+        </div>
+      </form>
+
+      <details class="tip">
+        <summary>Try voice commands</summary>
+        <p>Say: "Set origin CSMT", "Set destination Dadar", "Passengers 2", "Luggage 10", "Book now".</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> eFerry • Electric Ferry Booking</p>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+
